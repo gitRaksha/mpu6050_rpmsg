@@ -1,0 +1,15 @@
+#
+# Copyright (c) 2019 Nordic Semiconductor ASA
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+sample:
+  name: MPU6050 Sensor with OpenAMP RPMsg
+tests:
+  sample.sensor.mpu6050_rpmsg:
+    build_only: true
+    platform_allow: stm32mp257f_dk # Add your board
+    tags: sensors ipm openamp
+    integration_platforms:
+      - stm32mp257f_dk
